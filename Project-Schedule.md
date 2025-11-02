@@ -1,1 +1,1 @@
-Link to schedule: 
+Link to schedule: https://github.com/users/hawa7555/projects/1
