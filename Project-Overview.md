@@ -88,7 +88,7 @@ Harshal Wadhwa - Full implementation (Buildroot, drivers, application, integrati
 
 [Link to Schedule Page](https://github.com/users/hawa7555/projects/1)
 
-##Issues tracking
+## Issues tracking
 
 https://github.com/hawa7555/ai-tutor-app/issues
 
