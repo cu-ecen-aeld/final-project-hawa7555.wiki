@@ -76,10 +76,6 @@ Audio processing, AI model Integration.
   - Custom device driver source code
   - Application Makefiles/build system
 
-**Schedule/Projects Repository:**
-- Repository: https://github.com/hawa7555/final-project-assignment-hawa7555
-- Contains: GitHub Projects board for sprint tracking
-
 ## Team Members
 
 Harshal Wadhwa - Full implementation (Buildroot, drivers, application, integration)
