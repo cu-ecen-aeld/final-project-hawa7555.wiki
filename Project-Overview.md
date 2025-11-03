@@ -30,7 +30,7 @@ It has a device driver (/dev/led_status) to control GPIO-connected LEDs indicati
 
 ## Hardware Platform
 
-My project plans to support **Raspberry Pi 4 (4GB RAM)** hardware utilizing an SD card to load a custom Buildroot Linux image. In addition to the Linux Buildroot image, we will also sideload the AI tutor application package similar to the aesd-assignments package structure. This is all based off our Assignment 5 Buildroot repository.
+My project plans to support **Raspberry Pi 4 (4GB RAM)** hardware utilizing an SD card to load a custom Buildroot Linux image. In addition to the Linux Buildroot image, I will also sideload the AI tutor application package similar to the aesd-assignments package structure. This is all based off our Assignment 5 Buildroot repository.
 
 **Additional Hardware:**
 - USB microphone for voice input
