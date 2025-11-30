@@ -70,7 +70,7 @@ Audio processing, AI model Integration.
   - Build and deployment scripts
 
 **Application Source Code Repository:**
-- Repository: https://github.com/hawa7555/ai-tutor-app
+- Repository: https://github.com/hawa7555/final-project-assignment-hawa7555
 - Contains:
   - Application code
   - Custom device driver source code
