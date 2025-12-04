@@ -88,3 +88,5 @@ Harshal Wadhwa - Full implementation (Buildroot, drivers, application, integrati
 
 https://github.com/hawa7555/final-project-assignment-hawa7555/issues
 
+## Video Demo Page
+https://github.com/cu-ecen-aeld/final-project-hawa7555/wiki/Harshal's-Final-Project-Video
