@@ -33,7 +33,7 @@ This includes Harshal's contribution to the AI-Powered Voice Tutor running on Ra
 
 ### 5. Thread Synchronization
 - **Problem:** Multiple threads for audio capture, processing, and playback, so issue with synchronization and data ordering
-- **Solution:** Use of pthread mutexes and condition variables
+- **Solution:** Use of pthread mutexes, condition variables, and queues
 
 ## Lessons Learned
 1. **Incremental Development:** Test components individually before integration, also test user applications separate from buildroot first (Like Raspian)
