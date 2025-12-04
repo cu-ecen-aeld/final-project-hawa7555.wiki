@@ -90,3 +90,6 @@ https://github.com/hawa7555/final-project-assignment-hawa7555/issues
 
 ## Student Video Demos
 https://github.com/cu-ecen-aeld/final-project-hawa7555/wiki/Harshal's-Final-Project-Video
+
+## Future work
+Host-communication which was demonstrated above was not implemented, will be done in future. Please don't consider that.
