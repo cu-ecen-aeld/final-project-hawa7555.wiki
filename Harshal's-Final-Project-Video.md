@@ -38,5 +38,5 @@ This includes Harshal's contribution to the AI-Powered Voice Tutor running on Ra
 ## Lessons Learned
 1. **Incremental Development:** Test components individually before integration, also test user applications separate from buildroot first (Like Raspian)
 2. **Edge cases in parser algo:** Whitespace handling and edge cases in text processing
-3. **Driver Development:** Be as simple as you can, more compoments/functions, more failure points, more things to debug\
+3. **Driver Development:** Be as simple as you can, more compoments/functions, more failure points, more things to debug
 4. **Multi threading architecture:** It actually helps for parallel processing and faster response
