@@ -7,7 +7,7 @@ This includes Harshal's contribution to the AI-Powered Voice Tutor running on Ra
 ## The Video demonstrates:
 - Hardware setup: Raspberry Pi 4, USB microphone, Speakers (3.5mm audio jack), LEDs, Start & Cancel buttons
 - Threads intitilization, boot process, Start button usage
-- Demo asking a question (recorded through mic) - "What is a Kernel module ?"
+- Demo asking a question (recorded through mic) - "What is a Kernel module ?", "What is microcontroller and embedded systems"
 - Whisper output (Speech-text), LLM streaming output, Threads working in parallel
 - Status of LED, Green - Thinking, Red - Listening & Speaking
 - Speaker outputting the answer
