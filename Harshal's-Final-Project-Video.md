@@ -27,7 +27,7 @@ This includes Harshal's contribution to the AI-Powered Voice Tutor running on Ra
 - **Problem:** Buildroot cross compliation output files and images
 - **Solution:** Testing with nm, strings, readelf tools to verify that actual change has taken place before flashing image in SD card
 
-### 4. Buildroot Integration
+### 4. Buildroot boot issue
 - **Problem:** Boot sequence timing, filesystem mounting, service initialization
 - **Solution:** Create custom inittab, bootconfig.txt, S00mount, S20audio
 
